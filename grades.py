@@ -6,4 +6,4 @@ def average(grades):
 
 # Example usage
 scores = [88, 92, 79, 95]
-print(average(scores))  # Output: 88.5
+print(average(scores))  # Output: 88.5python -m pytest
